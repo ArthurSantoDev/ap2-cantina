@@ -5,7 +5,7 @@ Trabalho prático da disciplina de Desenvolvimento Back-End (AP2). O projeto é 
 **Integrantes da dupla:**
 
 - Arthur Do Espirito Santo
-- (outro integrante)
+- Nicolas de Campos Severo
 
 ## Tecnologias utilizadas
 
